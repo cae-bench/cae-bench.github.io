@@ -13,3 +13,5 @@
 | 数值与统计口径 | [metrics.md](metrics.md) | 图表、指标与结果计算 |
 | 仓库文件与依赖 | [repository.md](repository.md) | 新增依赖、资产和配置 |
 | 生命周期与兼容 | [lifecycle.md](lifecycle.md) | 替换、删除功能或处理旧内容 |
+
+网站数据文件、统计口径与更新步骤见 [数据说明](../data-sources.md)。

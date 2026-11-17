@@ -10,15 +10,20 @@
     "lint": "biome lint . --error-on-warnings",
     "lint:fix": "biome lint --write . --error-on-warnings",
     "format": "biome format --write .",
-    "format:check": "biome format ."
+    "format:check": "biome format .",
+    "test": "vitest run",
+    "data:export": "python scripts/export-paper-data.py"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.5.15",
     "@tailwindcss/vite": "^4.3.3",
     "@vitejs/plugin-vue": "^6.0.9",
+    "@vue/test-utils": "^2.6.0",
+    "jsdom": "^31.0.1",
     "tailwindcss": "^4.3.3",
     "typescript": "^5.9.3",
     "vite": "^8.3.2",
+    "vitest": "^5.1.0",
     "vue-tsc": "^3.3.12"
   },
   "dependencies": {

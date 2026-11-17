@@ -1,23 +1,12 @@
 <script setup lang="ts">
-import { benchmarkRows, benchmarkSummary, outcomes } from "../data/benchmark";
-
-const highlights = [
-  { value: benchmarkSummary.caseCount.toLocaleString("en-US"), label: "evaluation cases" },
-  { value: String(benchmarkRows.length), label: "models compared" },
-  { value: String(outcomes.length), label: "outcome categories" },
-];
+import type { BenchmarkData } from "../data/benchmark";
+defineProps<{ metadata: BenchmarkData["metadata"] }>();
 </script>
-
 <template>
-  <section class="intro-band" aria-label="Study summary">
-    <p>
-      As models become more capable, benchmark scores alone tell an incomplete story. We examine
-      the <em>entire path</em> from prompt to executable engineering result.
-    </p>
-    <div class="intro-stats">
-      <div v-for="item in highlights" :key="item.label">
-        <strong>{{ item.value }}</strong><span>{{ item.label }}</span>
-      </div>
-    </div>
-  </section>
+  <section class="study-band" aria-label="Study at a glance"><div class="container study-inner">
+    <dl class="study-stat"><dt>Computational tasks</dt><dd>{{ metadata.computationalTasks }}</dd></dl>
+    <dl class="study-stat"><dt>AI models</dt><dd>{{ metadata.modelCount }}</dd></dl>
+    <dl class="study-stat"><dt>Reasoning configurations</dt><dd>{{ metadata.configurationCount }}</dd></dl>
+    <dl class="study-stat"><dt>Computational test cases</dt><dd>{{ metadata.caseCount }}</dd></dl>
+  </div></section>
 </template>

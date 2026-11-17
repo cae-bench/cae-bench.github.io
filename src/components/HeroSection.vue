@@ -1,30 +1,30 @@
+<script setup lang="ts">
+import { computed } from "vue";
+import type { BenchmarkData } from "../data/benchmark";
+import { paperUrl } from "../data/benchmark";
+import { score } from "../lib/charts";
+const props = defineProps<{ data: BenchmarkData }>();
+const example = computed(() => props.data.representatives.find((row) => row.id === "gpt-6.1-sol--medium"));
+</script>
 <template>
-  <section class="hero">
+  <section class="hero container">
     <div class="hero-copy">
-      <SectionEyebrow>RESEARCH PROJECT <span class="eyebrow-dot">·</span> 2026</SectionEyebrow>
-      <h1>Can AI do<br />engineering?</h1>
-      <p class="hero-lede">
-        A benchmark for evaluating how language models reason about, build, and validate
-        computer-aided engineering workflows.
-      </p>
-      <div class="hero-actions">
-        <a class="button button-primary" href="#results">Explore the results <span aria-hidden="true">↓</span></a>
-        <a class="text-link" href="#paper">Read the paper <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="hero-meta">
-        <span><i class="status-dot"></i> Benchmark overview</span>
-        <span>Research preview · Placeholder data</span>
-      </div>
+      <p class="eyebrow"><span class="status-dot"></span> CAE-BENCH <span class="eyebrow-separator">/</span> RESEARCH & DATA</p>
+      <h1>Reusable CAE<br /><em>solver development.</em></h1>
+      <p class="hero-lede">A benchmark for AI agents that build reusable engineering simulation solvers.</p>
+
+      <div class="hero-actions"><a class="button button-primary" href="#results">Explore the results <span aria-hidden="true">↓</span></a><a class="inline-link" :href="paperUrl" target="_blank" rel="noopener noreferrer">Read the paper ↗</a></div>
+      <p class="hero-publication">arXiv:2611.21273 <span>·</span> November 2026 <span>·</span> RC7</p>
     </div>
-    <div class="hero-art" aria-hidden="true">
-      <div class="orbit orbit-one"></div>
-      <div class="orbit orbit-two"></div>
-      <div class="orbit orbit-three"></div>
-      <div class="art-core"><span>CAE</span><small>01 / 26</small></div>
-      <div class="art-tag tag-top"><span class="tag-icon">⌘</span><span>DESIGN<br /><b>SPACE</b></span></div>
-      <div class="art-tag tag-bottom"><span class="tag-icon tag-icon-orange">↗</span><span>MODEL<br /><b>PERFORMANCE</b></span></div>
-      <span class="art-coordinate coord-a">42° 21′ 08.4″ N</span>
-      <span class="art-coordinate coord-b">ENGINEERING / AI</span>
-    </div>
+    <a v-if="example" class="hero-insight" href="#results" aria-label="Explore the comparison between fixed problems and varying physical inputs">
+      <div class="insight-top"><span>MODEL COMPARISON</span><span aria-hidden="true">↗</span></div>
+
+      <div class="hero-chart">
+        <div class="hero-bar-row"><div><span>Fixed problems (24)</span><strong>{{ score(example.scores.fixed, 0) }}<small>/100</small></strong></div><div class="hero-track"><span class="hero-fill light" :style="{ width: `${(example.scores.fixed ?? 0) * 100}%` }"></span></div></div>
+        <div class="hero-bar-row"><div><span>Varying physical inputs (56)</span><strong>{{ score(example.scores.varying) }}<small>/100</small></strong></div><div class="hero-track"><span class="hero-fill" :style="{ width: `${(example.scores.varying ?? 0) * 100}%` }"></span></div></div>
+      </div>
+      <div class="insight-bottom"><span>GPT-6.1 Sol · medium effort</span><span>Mean task score</span></div>
+      <p class="insight-note">Each task has equal weight in the average score.</p>
+    </a>
   </section>
 </template>
