@@ -2,7 +2,7 @@
 import { computed, ref } from "vue";
 import type { ModelResult, OutcomeCounts } from "../data/benchmark";
 import { outcomes } from "../data/benchmark";
-const props = defineProps<{ rows: ModelResult[] }>();
+defineProps<{ rows: ModelResult[] }>();
 const conditional = ref(false);
 const view = ref("chart");
 const counts = (row: ModelResult) => conditional.value ? row.conditionalOutcomes : row.outcomes;
@@ -14,8 +14,8 @@ const caption = computed(() => conditional.value ? "Held-out case outcomes on ta
 </script>
 <template>
   <div class="chart-panel outcome-panel">
-    <div class="panel-heading"><div><p class="chart-kicker">CASE OUTCOMES</p><h3>Case outcomes</h3></div><div class="segmented" role="group" aria-label="Outcomes view"><button type="button" :aria-pressed="view === 'chart'" @click="view = 'chart'">Chart</button><button type="button" :aria-pressed="view === 'table'" @click="view = 'table'">Table</button></div></div>
-    <div class="metric-tabs compact" role="group" aria-label="Outcome case selection"><button type="button" :aria-pressed="!conditional" @click="conditional = false">All computational cases</button><button type="button" :aria-pressed="conditional" @click="conditional = true">Held-out after full public score</button></div>
+    <div class="panel-heading"><div><p class="chart-kicker">CASE OUTCOMES</p><h3>Case outcomes</h3></div><fieldset class="segmented"><legend class="sr-only">Outcomes view</legend><button type="button" :aria-pressed="view === 'chart'" @click="view = 'chart'">Chart</button><button type="button" :aria-pressed="view === 'table'" @click="view = 'table'">Table</button></fieldset></div>
+    <fieldset class="metric-tabs compact"><legend class="sr-only">Outcome case selection</legend><button type="button" :aria-pressed="!conditional" @click="conditional = false">All computational cases</button><button type="button" :aria-pressed="conditional" @click="conditional = true">Held-out after full public score</button></fieldset>
     <ul class="chart-legend"><li v-for="outcome in outcomes" :key="outcome.key"><i :style="{ backgroundColor: outcome.color }"></i>{{ outcome.label }}</li></ul>
     <div v-if="view === 'chart'" class="chart-scroll"><svg class="data-svg" :viewBox="`0 0 960 ${rows.length * 33 + 60}`" role="img" aria-labelledby="outcome-title outcome-desc"><title id="outcome-title">Distribution of case outcomes</title><desc id="outcome-desc">Five mutually exclusive categories sum to 100 percent. N shows the actual number of cases in each model’s selected set. Exact counts are available in table view.</desc>
       <g v-for="tick in [0,25,50,75,100]" :key="tick"><line :x1="208 + tick * 6.2" :x2="208 + tick * 6.2" y1="8" :y2="rows.length * 33 + 16" class="gridline" /><text :x="208 + tick * 6.2" :y="rows.length * 33 + 38" text-anchor="middle" class="tick-label">{{ tick }}%</text></g>

@@ -4,6 +4,8 @@
 
 ## 文档导航
 
+- 开发、检查、部署与数据更新入口：[ai-docs/development.md](ai-docs/development.md)
+- 数据来源与统计口径：[ai-docs/data-sources.md](ai-docs/data-sources.md)
 - 前端结构与 Vue / TypeScript 约定：[ai-docs/standards/frontend.md](ai-docs/standards/frontend.md)
 - 视觉与无障碍约定：[ai-docs/standards/design.md](ai-docs/standards/design.md)
 - 测试约定：[ai-docs/standards/testing.md](ai-docs/standards/testing.md)

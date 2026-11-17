@@ -12,7 +12,7 @@ const emit = defineEmits<{ "update:modelValue": [value: string] }>();
 const id = useId();
 const root = ref<HTMLDivElement | null>(null);
 const trigger = ref<HTMLButtonElement | null>(null);
-const list = ref<HTMLUListElement | null>(null);
+const list = ref<HTMLDivElement | null>(null);
 const opened = ref(false);
 const opensUp = ref(false);
 const activeIndex = ref(0);
@@ -92,10 +92,10 @@ onBeforeUnmount(() => document.removeEventListener("pointerdown", outside));
       <span>{{ selected?.label ?? 'Select' }}</span>
       <svg viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3" /></svg>
     </button>
-    <ul v-if="opened" :id="`${id}-options`" ref="list" class="select-options" role="listbox" :aria-label="label">
-      <li v-for="(option,index) in options" :id="`${id}-option-${index}`" :key="option.value" role="option" :aria-selected="option.value === modelValue" :class="{ 'is-active': index === activeIndex }" @mouseenter="activeIndex = index" @mousedown.prevent @click="choose(index)">
+    <div v-if="opened" :id="`${id}-options`" ref="list" class="select-options" role="listbox" :aria-label="label">
+      <div v-for="(option,index) in options" :id="`${id}-option-${index}`" :key="option.value" role="option" tabindex="-1" :aria-selected="option.value === modelValue" :class="{ 'is-active': index === activeIndex }" @mouseenter="activeIndex = index" @click="choose(index)" @keydown.enter.prevent="choose(index)" @keydown.space.prevent="choose(index)">
         <span>{{ option.label }}</span><span class="select-check" aria-hidden="true">{{ option.value === modelValue ? '✓' : '' }}</span>
-      </li>
-    </ul>
+      </div>
+    </div>
   </div>
 </template>

@@ -10,7 +10,7 @@ describe("chart point hover boundaries", () => {
   it("restores point size when the pointer leaves a point or chart", async () => {
     const wrapper = chart();
     const svg = wrapper.get(costSvg);
-    const point = svg.findAll("circle")[0]!;
+    const point = svg.get(".chart-point");
     await point.trigger("mouseenter");
     expect(point.attributes("r")).toBe("7");
     await point.trigger("mouseleave");
@@ -22,7 +22,7 @@ describe("chart point hover boundaries", () => {
   });
   it("does not keep clicked or focused points enlarged", async () => {
     const wrapper = chart();
-    const point = wrapper.get(costSvg).findAll("circle")[0]!;
+    const point = wrapper.get(costSvg).get(".chart-point");
     await point.trigger("focus");
     await point.trigger("click");
     expect(point.attributes("r")).toBe("5");
@@ -30,8 +30,8 @@ describe("chart point hover boundaries", () => {
   });
   it("keeps hover local to one chart", async () => {
     const wrapper = chart();
-    await wrapper.get(effortSvg).findAll("circle")[0]!.trigger("mouseenter");
-    expect(wrapper.get(costSvg).findAll("circle")[0]!.attributes("r")).toBe("5");
+    await wrapper.get(effortSvg).get(".chart-point").trigger("mouseenter");
+    expect(wrapper.get(costSvg).get(".chart-point").attributes("r")).toBe("5");
     wrapper.unmount();
   });
   it("clears hover outside the actual plot bounds and on metric changes", async () => {
@@ -48,12 +48,12 @@ describe("chart point hover boundaries", () => {
       y: 0,
       toJSON: () => ({}),
     });
-    const point = svg.findAll("circle")[0]!;
+    const point = svg.get(".chart-point");
     await point.trigger("mouseenter");
     await svg.trigger("mousemove", { clientX: 20, clientY: 30 });
     expect(point.attributes("r")).toBe("5");
     await point.trigger("mouseenter");
-    await wrapper.findAll(".metric-tabs button")[1]!.trigger("click");
+    await wrapper.get(".metric-tabs button[aria-pressed='false']").trigger("click");
     expect(point.attributes("r")).toBe("5");
     wrapper.unmount();
   });
@@ -74,7 +74,7 @@ describe("chart point hover boundaries", () => {
       y: 0,
       toJSON: () => ({}),
     });
-    const point = svg.findAll("circle")[0]!;
+    const point = svg.get(".chart-point");
     await point.trigger("mouseenter");
     await svg.trigger("mousemove", { clientX: rect.clientX, clientY: rect.clientY });
     expect(point.attributes("r")).toBe("5");

@@ -37,7 +37,7 @@ onMounted(loadData);
 
 <template>
   <a class="skip-link" href="#main">Skip to content</a>
-  <SiteHeader />
+  <SiteHeader id="top" />
   <main id="main">
     <template v-if="data">
       <HeroSection :data="data" />

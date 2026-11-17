@@ -39,6 +39,12 @@ select,
 summary {
   -webkit-tap-highlight-color: transparent;
 }
+fieldset {
+  min-inline-size: 0;
+  margin: 0;
+  padding-block-start: 0;
+  border: 0;
+}
 button,
 summary,
 button {
@@ -133,16 +139,16 @@ img {
   align-items: center;
   gap: 27px;
 }
-.site-header nav a,
-.header-resources a {
+.site-header :where(nav a),
+.header-resources :where(a) {
   text-decoration: none;
   font-size: 15px;
 }
-.site-header nav a {
+.site-header :where(nav a) {
   color: #57665c;
 }
-.site-header nav a:hover,
-.header-resources a:hover {
+.site-header :where(nav a:hover),
+.header-resources :where(a:hover) {
   color: var(--green);
 }
 .header-resources {
@@ -442,7 +448,7 @@ h2 em {
 .metric-tabs button:hover {
   background: #f1f4ed;
 }
-.metric-tabs button span {
+.metric-tabs button :where(span) {
   font-size: 12px;
   color: #64785b;
   margin-left: 8px;
@@ -531,7 +537,7 @@ h2 em {
   box-shadow: 0 1px 3px #1d3e1c0e;
 }
 .leaderboard {
-  margin-top: 2px;
+  margin: 2px 0 0;
 }
 .bar-axis,
 .leaderboard-row {
@@ -871,7 +877,7 @@ summary {
 summary::-webkit-details-marker {
   display: none;
 }
-summary > span {
+.chart-method > summary > :where(span) {
   font-size: 17px;
 }
 .original-figures {
@@ -960,7 +966,7 @@ figcaption {
 .result-table tr:hover {
   background: #f8faf4;
 }
-.result-table th small {
+.result-table th :where(small) {
   display: block;
   color: #687b5b;
   font-size: 12px;
@@ -1600,11 +1606,11 @@ figcaption {
   html {
     scroll-behavior: auto;
   }
-  *,
-  *::before,
-  *::after {
-    animation: none !important;
-    transition: none !important;
+  :root *,
+  :root *::before,
+  :root *::after {
+    animation: none;
+    transition: none;
   }
 }
 
@@ -1666,7 +1672,7 @@ figcaption {
   scrollbar-width: thin;
   scrollbar-color: #b6c8b6 #fff;
 }
-.select-options li {
+.select-options > :where(div) {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -1678,10 +1684,10 @@ figcaption {
   cursor: pointer;
   white-space: nowrap;
 }
-.select-options li.is-active {
+.select-options > [role="option"].is-active {
   background: #edf3e9;
 }
-.select-options li[aria-selected="true"] {
+.select-options > [role="option"][aria-selected="true"] {
   color: var(--green-dark);
 }
 .select-check {

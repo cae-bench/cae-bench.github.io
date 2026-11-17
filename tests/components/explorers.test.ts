@@ -35,10 +35,11 @@ describe("research explorers", () => {
     await wrapper.get(".table-bottom button").trigger("click");
     expect(wrapper.findAll("tbody tr")).toHaveLength(25);
     await wrapper.get("[role=combobox]").trigger("click");
-    await wrapper
+    const prescribed = wrapper
       .findAll("[role=option]")
-      .find((option) => option.text() === "Prescribed PDEs")!
-      .trigger("click");
+      .find((option) => option.text() === "Prescribed PDEs");
+    if (!prescribed) throw new Error("Prescribed PDE option should be available");
+    await prescribed.trigger("click");
     expect(wrapper.findAll("tbody tr")).toHaveLength(10);
     await wrapper.get("input").setValue("heat-conduction");
     expect(wrapper.findAll("tbody tr")).toHaveLength(2);

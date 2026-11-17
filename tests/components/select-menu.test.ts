@@ -17,7 +17,7 @@ describe("styled select menu", () => {
     expect(wrapper.find("select").exists()).toBe(false);
     await wrapper.get("[role=combobox]").trigger("click");
     expect(wrapper.findAll("[role=option]")).toHaveLength(3);
-    await wrapper.findAll("[role=option]")[2]!.trigger("click");
+    await wrapper.get('[role="option"]:nth-child(3)').trigger("click");
     expect(wrapper.emitted("update:modelValue")?.[0]).toEqual(["gemini"]);
     expect(wrapper.find("[role=listbox]").exists()).toBe(false);
     await wrapper.setProps({ modelValue: "gemini" });
@@ -30,7 +30,7 @@ describe("styled select menu", () => {
     (control.element as HTMLButtonElement).focus();
     await control.trigger("keydown", { key: "ArrowDown" });
     await control.trigger("keydown", { key: "End" });
-    expect(wrapper.findAll("[role=option]")[2]!.classes()).toContain("is-active");
+    expect(wrapper.get('[role="option"]:nth-child(3)').classes()).toContain("is-active");
     await control.trigger("keydown", { key: "Home" });
     await control.trigger("keydown", { key: "ArrowDown" });
     await control.trigger("keydown", { key: "Enter" });
