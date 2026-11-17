@@ -16,15 +16,16 @@ const example = computed(() => props.data.representatives.find((row) => row.id =
       <div class="hero-actions"><a class="button button-primary" href="#results">Explore the results <span aria-hidden="true">↓</span></a><a class="inline-link" :href="paperUrl" target="_blank" rel="noopener noreferrer">Read the paper ↗</a></div>
       <p class="hero-publication">arXiv:2611.21273 <span>·</span> November 2026 <span>·</span> RC7</p>
     </div>
-    <a v-if="example" class="hero-insight" href="#results" aria-label="Explore the comparison between fixed problems and varying physical inputs">
-      <div class="insight-top"><span>MODEL COMPARISON</span><span aria-hidden="true">↗</span></div>
+    <article v-if="example" class="hero-insight" aria-labelledby="hero-insight-title">
+      <div class="insight-top"><span>AI SOLVER PERFORMANCE</span></div>
+      <h2 id="hero-insight-title" class="insight-title">Limited generalization<br />performance.</h2>
+      <p class="insight-score-label">Mean task score <span>/ 100</span></p>
 
-      <div class="hero-chart">
-        <div class="hero-bar-row"><div><span>Fixed problems (24)</span><strong>{{ score(example.scores.fixed, 0) }}<small>/100</small></strong></div><div class="hero-track"><span class="hero-fill light" :style="{ width: `${(example.scores.fixed ?? 0) * 100}%` }"></span></div></div>
-        <div class="hero-bar-row"><div><span>Varying physical inputs (56)</span><strong>{{ score(example.scores.varying) }}<small>/100</small></strong></div><div class="hero-track"><span class="hero-fill" :style="{ width: `${(example.scores.varying ?? 0) * 100}%` }"></span></div></div>
+      <div id="hero-insight-scores" class="hero-chart">
+        <div class="hero-bar-row"><div><span>Fixed problems</span><strong>{{ score(example.scores.fixed, 0) }}<small>/100</small></strong></div><div class="hero-track"><span class="hero-fill light" :style="{ width: `${(example.scores.fixed ?? 0) * 100}%` }"></span></div></div>
+        <div class="hero-bar-row hero-bar-row-limited"><div><span>Varying physical inputs</span><strong><span class="score-only">Only</span>{{ score(example.scores.varying) }}<small>/100</small></strong></div><div class="hero-track"><span class="hero-fill" :style="{ width: `${(example.scores.varying ?? 0) * 100}%` }"></span></div></div>
       </div>
-      <div class="insight-bottom"><span>GPT-6.1 Sol · medium effort</span><span>Mean task score</span></div>
-      <p class="insight-note">Each task has equal weight in the average score.</p>
-    </a>
+      <div id="hero-insight-model" class="insight-bottom"><span>GPT-6.1 Sol · medium effort</span></div>
+    </article>
   </section>
 </template>

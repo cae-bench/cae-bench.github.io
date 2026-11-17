@@ -277,11 +277,25 @@ h2 em {
   letter-spacing: 0.09em;
   color: #5b7362;
 }
-.insight-top > span:last-child {
-  font-size: 21px;
+.insight-title {
+  margin: 19px 0 26px;
+  font-family: Georgia, serif;
+  font-size: clamp(31px, 3vw, 40px);
+  font-weight: 400;
+  letter-spacing: -0.7px;
+  line-height: 1.15;
+}
+.insight-score-label {
+  margin: 0 0 17px;
+  font-size: 15px;
+  font-weight: 600;
+}
+.insight-score-label span {
+  color: var(--muted);
+  font-weight: 400;
 }
 .hero-bar-row {
-  margin-block: 23px;
+  margin-block: 18px 25px;
 }
 .hero-bar-row > div:first-child {
   display: flex;
@@ -309,10 +323,12 @@ h2 em {
 .hero-fill {
   display: block;
   height: 100%;
-  background: var(--green);
+  background: #a75b43;
+  transform-origin: left;
+  animation: hero-bar-reveal 800ms ease-out both;
 }
 .hero-fill.light {
-  background: #99b7a2;
+  background: #aabbaa;
 }
 .insight-bottom {
   border-top: 1px solid #d9e2d5;
@@ -323,11 +339,29 @@ h2 em {
   color: #5c7260;
   font-size: 13px;
 }
-.insight-note {
-  color: #798677;
-  font-size: 12px;
-  line-height: 1.6;
-  margin-block: 11px 0;
+.hero-bar-row-limited strong {
+  color: #984b35;
+  font-size: 40px;
+  letter-spacing: -1px;
+}
+.hero-bar-row-limited small {
+  color: #984b35;
+  letter-spacing: 0;
+}
+.score-only {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+@keyframes hero-bar-reveal {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
 }
 .study-band {
   border-block: 1px solid var(--line);
@@ -1314,19 +1348,20 @@ figcaption {
     padding: 24px;
   }
   .hero-chart {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 25px;
+    display: block;
   }
   .hero-bar-row {
-    margin-block: 3px 22px;
+    margin-block: 18px 25px;
   }
   .hero-bar-row > div:first-child {
     flex-wrap: wrap;
     font-size: 13px;
   }
   .hero-bar-row strong {
-    font-size: 24px;
+    font-size: 25px;
+  }
+  .hero-bar-row-limited strong {
+    font-size: 40px;
   }
   .study-inner {
     grid-template-columns: repeat(4, 1fr);
@@ -1569,8 +1604,8 @@ figcaption {
   .hero-chart {
     gap: 17px;
   }
-  .hero-bar-row > div:first-child > span {
-    width: 100%;
+  .hero-bar-row > div:first-child {
+    font-size: 14px;
   }
   .bar-axis,
   .leaderboard-row {
@@ -1733,10 +1768,6 @@ figcaption {
   line-height: 1.7;
   margin-bottom: 4px;
 }
-.hero-insight .insight-top {
-  margin-bottom: 27px;
-}
-
 .select-trigger:focus-visible {
   outline: none;
   border-color: var(--green);
