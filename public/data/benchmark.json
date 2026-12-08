@@ -4,12 +4,12 @@
     "arxivId": "2611.21273",
     "release": "RC7",
     "scoreScale": "0-1",
-    "sourceUpdatedAt": "2026-11-14T02:31:53.982948+00:00",
+    "sourceUpdatedAt": "2026-11-26T09:19:23.415288+00:00",
     "sourceCommit": "ae59825899e5223f7c5e510fd2b31edc87029e81",
-    "paperSourceCommit": "13f4ba7314d972e9ef1c0205edf6d903164e33bf",
-    "reportCount": 2079,
-    "modelCount": 12,
-    "configurationCount": 26,
+    "paperSourceCommit": "5da47f6b41989ffe09d3ae4dcc3451c4a1657e8f",
+    "reportCount": 2319,
+    "modelCount": 15,
+    "configurationCount": 29,
     "computationalTasks": 80,
     "infrastructureTasks": 2,
     "caseCount": 630,
@@ -56,18 +56,18 @@
       },
       {
         "path": "figures/data/experiment_results.json",
-        "sha256": "01b21d55563d9524e6010af324c8d19b76409c0bd23461b698d3cba6aad95938"
+        "sha256": "8d988934fa3362d18f8ac727de2b62d3a7e90f9f5e3e0314a057f30660a67a05"
       },
       {
         "path": "supplement/heldout_losses.json",
-        "sha256": "a0e46137a44de822ab7d803cc6b408bd7b55e226d4e3e6f3ccc316b0ab879e40"
+        "sha256": "695e3e99a23693d3eda83ae823fb262fa79136572c5a667f44b729edf6555f54"
       },
       {
         "path": "supplement/reference_records.json",
         "sha256": "30e0ffb65633a1f4e19d4dda50736c42bd8a31d82d8b43296a8ac4bf44603789"
       }
     ],
-    "sha256": "01b21d55563d9524e6010af324c8d19b76409c0bd23461b698d3cba6aad95938"
+    "sha256": "8d988934fa3362d18f8ac727de2b62d3a7e90f9f5e3e0314a057f30660a67a05"
   },
   "representatives": [
     {
@@ -447,6 +447,136 @@
       }
     },
     {
+      "id": "gpt-6.2-sol--medium",
+      "model": "GPT-6.2 Sol",
+      "modelId": "gpt-6.2-sol",
+      "effort": "medium",
+      "provider": "openai",
+      "coverage": 1.0,
+      "scores": {
+        "varying": 0.4996608231835587,
+        "pde": 0.8078108831751548,
+        "flow": 0.4064991771395878,
+        "fixed": 1.0,
+        "overall": 0.6497625762284911
+      },
+      "costs": {
+        "varying": 0.7795309464285715,
+        "pde": 0.3682760692307692,
+        "flow": 0.9038638162790698,
+        "fixed": 0.19617715416666667,
+        "overall": 0.60452480875
+      },
+      "publicScore": 0.5248559892285775,
+      "heldoutScore": 0.42368367888357034,
+      "fullPublicTasks": [
+        "compressible-thermal-rans-3d",
+        "fully-wet-steady",
+        "gas-film",
+        "generalized-newtonian-incompressible-steady-2d",
+        "heat-conduction-steady-2d",
+        "heat-conduction-transient-2d",
+        "immiscible-interface-2d",
+        "inviscid-compressible-steady-2d",
+        "inviscid-compressible-steady-3d",
+        "inviscid-compressible-transient-2d",
+        "inviscid-compressible-transient-3d",
+        "newtonian-compressible-steady-2d",
+        "newtonian-compressible-steady-3d",
+        "newtonian-incompressible-steady-2d",
+        "newtonian-incompressible-steady-3d",
+        "newtonian-lowmach-steady-2d",
+        "newtonian-lowmach-steady-3d",
+        "newtonian-lowmach-transient-2d",
+        "newtonian-lowmach-transient-3d",
+        "thermal-rans-3d",
+        "thermal-statistics-3d",
+        "thermal-urans-3d"
+      ],
+      "conditionalHeldoutScore": 0.6750313891661786,
+      "outcomes": {
+        "full": 371,
+        "partial": 43,
+        "rejected": 212,
+        "output": 0,
+        "execution": 4,
+        "total": 630
+      },
+      "conditionalOutcomes": {
+        "full": 134,
+        "partial": 10,
+        "rejected": 54,
+        "output": 0,
+        "execution": 0,
+        "total": 198
+      }
+    },
+    {
+      "id": "gpt-6.2-astra--medium",
+      "model": "GPT-6.2 Astra",
+      "modelId": "gpt-6.2-astra",
+      "effort": "medium",
+      "provider": "openai",
+      "coverage": 1.0,
+      "scores": {
+        "varying": 0.5157002625209083,
+        "pde": 0.8737060317590841,
+        "flow": 0.40746596019308773,
+        "fixed": 1.0,
+        "overall": 0.6609901837646358
+      },
+      "costs": {
+        "varying": 2.5351461071428574,
+        "pde": 0.6291416,
+        "flow": 3.1113800279069768,
+        "fixed": 0.30839335,
+        "overall": 1.86712028
+      },
+      "publicScore": 0.5249179215141214,
+      "heldoutScore": 0.4247552465845161,
+      "fullPublicTasks": [
+        "compressible-thermal-rans-3d",
+        "fully-wet-steady",
+        "gas-film",
+        "generalized-newtonian-incompressible-steady-2d",
+        "heat-conduction-steady-2d",
+        "heat-conduction-transient-2d",
+        "immiscible-interface-2d",
+        "inviscid-compressible-steady-2d",
+        "inviscid-compressible-steady-3d",
+        "inviscid-compressible-transient-2d",
+        "inviscid-compressible-transient-3d",
+        "newtonian-compressible-steady-2d",
+        "newtonian-compressible-steady-3d",
+        "newtonian-incompressible-steady-2d",
+        "newtonian-incompressible-steady-3d",
+        "newtonian-lowmach-steady-2d",
+        "newtonian-lowmach-steady-3d",
+        "newtonian-lowmach-transient-2d",
+        "newtonian-lowmach-transient-3d",
+        "thermal-rans-3d",
+        "thermal-statistics-3d",
+        "thermal-urans-3d"
+      ],
+      "conditionalHeldoutScore": 0.6746447749966518,
+      "outcomes": {
+        "full": 378,
+        "partial": 45,
+        "rejected": 206,
+        "output": 0,
+        "execution": 1,
+        "total": 630
+      },
+      "conditionalOutcomes": {
+        "full": 133,
+        "partial": 11,
+        "rejected": 54,
+        "output": 0,
+        "execution": 0,
+        "total": 198
+      }
+    },
+    {
       "id": "gemini-3.8-flash--medium",
       "model": "Gemini 3.8 Flash",
       "modelId": "gemini-3.8-flash",
@@ -575,6 +705,71 @@
         "output": 0,
         "execution": 0,
         "total": 189
+      }
+    },
+    {
+      "id": "gemini-4-carbon--medium",
+      "model": "Gemini 4 Carbon",
+      "modelId": "gemini-4-carbon",
+      "effort": "medium",
+      "provider": "gemini",
+      "coverage": 1.0,
+      "scores": {
+        "varying": 0.4828481363254368,
+        "pde": 0.7815124912933937,
+        "flow": 0.3925542615676824,
+        "fixed": 1.0,
+        "overall": 0.6379936954278058
+      },
+      "costs": {
+        "varying": 5.8800158375,
+        "pde": 1.8563474153846156,
+        "flow": 7.096473732558139,
+        "fixed": 0.8316117708333334,
+        "overall": 4.3654946175
+      },
+      "publicScore": 0.5020745247222629,
+      "heldoutScore": 0.4125086950728877,
+      "fullPublicTasks": [
+        "compressible-thermal-rans-3d",
+        "fully-wet-steady",
+        "gas-film",
+        "generalized-newtonian-incompressible-steady-2d",
+        "heat-conduction-steady-2d",
+        "heat-conduction-transient-2d",
+        "immiscible-interface-2d",
+        "inviscid-compressible-steady-2d",
+        "inviscid-compressible-steady-3d",
+        "inviscid-compressible-transient-2d",
+        "inviscid-compressible-transient-3d",
+        "newtonian-compressible-steady-2d",
+        "newtonian-compressible-steady-3d",
+        "newtonian-incompressible-steady-2d",
+        "newtonian-incompressible-steady-3d",
+        "newtonian-lowmach-steady-2d",
+        "newtonian-lowmach-steady-3d",
+        "newtonian-lowmach-transient-2d",
+        "newtonian-lowmach-transient-3d",
+        "thermal-rans-3d",
+        "thermal-statistics-3d",
+        "thermal-urans-3d"
+      ],
+      "conditionalHeldoutScore": 0.668031711509236,
+      "outcomes": {
+        "full": 356,
+        "partial": 32,
+        "rejected": 191,
+        "output": 0,
+        "execution": 51,
+        "total": 630
+      },
+      "conditionalOutcomes": {
+        "full": 132,
+        "partial": 11,
+        "rejected": 55,
+        "output": 0,
+        "execution": 0,
+        "total": 198
       }
     },
     {
@@ -1771,6 +1966,136 @@
       }
     },
     {
+      "id": "gpt-6.2-sol--medium",
+      "model": "GPT-6.2 Sol",
+      "modelId": "gpt-6.2-sol",
+      "effort": "medium",
+      "provider": "openai",
+      "coverage": 1.0,
+      "scores": {
+        "varying": 0.4996608231835587,
+        "pde": 0.8078108831751548,
+        "flow": 0.4064991771395878,
+        "fixed": 1.0,
+        "overall": 0.6497625762284911
+      },
+      "costs": {
+        "varying": 0.7795309464285715,
+        "pde": 0.3682760692307692,
+        "flow": 0.9038638162790698,
+        "fixed": 0.19617715416666667,
+        "overall": 0.60452480875
+      },
+      "publicScore": 0.5248559892285775,
+      "heldoutScore": 0.42368367888357034,
+      "fullPublicTasks": [
+        "compressible-thermal-rans-3d",
+        "fully-wet-steady",
+        "gas-film",
+        "generalized-newtonian-incompressible-steady-2d",
+        "heat-conduction-steady-2d",
+        "heat-conduction-transient-2d",
+        "immiscible-interface-2d",
+        "inviscid-compressible-steady-2d",
+        "inviscid-compressible-steady-3d",
+        "inviscid-compressible-transient-2d",
+        "inviscid-compressible-transient-3d",
+        "newtonian-compressible-steady-2d",
+        "newtonian-compressible-steady-3d",
+        "newtonian-incompressible-steady-2d",
+        "newtonian-incompressible-steady-3d",
+        "newtonian-lowmach-steady-2d",
+        "newtonian-lowmach-steady-3d",
+        "newtonian-lowmach-transient-2d",
+        "newtonian-lowmach-transient-3d",
+        "thermal-rans-3d",
+        "thermal-statistics-3d",
+        "thermal-urans-3d"
+      ],
+      "conditionalHeldoutScore": 0.6750313891661786,
+      "outcomes": {
+        "full": 371,
+        "partial": 43,
+        "rejected": 212,
+        "output": 0,
+        "execution": 4,
+        "total": 630
+      },
+      "conditionalOutcomes": {
+        "full": 134,
+        "partial": 10,
+        "rejected": 54,
+        "output": 0,
+        "execution": 0,
+        "total": 198
+      }
+    },
+    {
+      "id": "gpt-6.2-astra--medium",
+      "model": "GPT-6.2 Astra",
+      "modelId": "gpt-6.2-astra",
+      "effort": "medium",
+      "provider": "openai",
+      "coverage": 1.0,
+      "scores": {
+        "varying": 0.5157002625209083,
+        "pde": 0.8737060317590841,
+        "flow": 0.40746596019308773,
+        "fixed": 1.0,
+        "overall": 0.6609901837646358
+      },
+      "costs": {
+        "varying": 2.5351461071428574,
+        "pde": 0.6291416,
+        "flow": 3.1113800279069768,
+        "fixed": 0.30839335,
+        "overall": 1.86712028
+      },
+      "publicScore": 0.5249179215141214,
+      "heldoutScore": 0.4247552465845161,
+      "fullPublicTasks": [
+        "compressible-thermal-rans-3d",
+        "fully-wet-steady",
+        "gas-film",
+        "generalized-newtonian-incompressible-steady-2d",
+        "heat-conduction-steady-2d",
+        "heat-conduction-transient-2d",
+        "immiscible-interface-2d",
+        "inviscid-compressible-steady-2d",
+        "inviscid-compressible-steady-3d",
+        "inviscid-compressible-transient-2d",
+        "inviscid-compressible-transient-3d",
+        "newtonian-compressible-steady-2d",
+        "newtonian-compressible-steady-3d",
+        "newtonian-incompressible-steady-2d",
+        "newtonian-incompressible-steady-3d",
+        "newtonian-lowmach-steady-2d",
+        "newtonian-lowmach-steady-3d",
+        "newtonian-lowmach-transient-2d",
+        "newtonian-lowmach-transient-3d",
+        "thermal-rans-3d",
+        "thermal-statistics-3d",
+        "thermal-urans-3d"
+      ],
+      "conditionalHeldoutScore": 0.6746447749966518,
+      "outcomes": {
+        "full": 378,
+        "partial": 45,
+        "rejected": 206,
+        "output": 0,
+        "execution": 1,
+        "total": 630
+      },
+      "conditionalOutcomes": {
+        "full": 133,
+        "partial": 11,
+        "rejected": 54,
+        "output": 0,
+        "execution": 0,
+        "total": 198
+      }
+    },
+    {
       "id": "gemini-3.8-flash--medium",
       "model": "Gemini 3.8 Flash",
       "modelId": "gemini-3.8-flash",
@@ -1899,6 +2224,71 @@
         "output": 0,
         "execution": 0,
         "total": 189
+      }
+    },
+    {
+      "id": "gemini-4-carbon--medium",
+      "model": "Gemini 4 Carbon",
+      "modelId": "gemini-4-carbon",
+      "effort": "medium",
+      "provider": "gemini",
+      "coverage": 1.0,
+      "scores": {
+        "varying": 0.4828481363254368,
+        "pde": 0.7815124912933937,
+        "flow": 0.3925542615676824,
+        "fixed": 1.0,
+        "overall": 0.6379936954278058
+      },
+      "costs": {
+        "varying": 5.8800158375,
+        "pde": 1.8563474153846156,
+        "flow": 7.096473732558139,
+        "fixed": 0.8316117708333334,
+        "overall": 4.3654946175
+      },
+      "publicScore": 0.5020745247222629,
+      "heldoutScore": 0.4125086950728877,
+      "fullPublicTasks": [
+        "compressible-thermal-rans-3d",
+        "fully-wet-steady",
+        "gas-film",
+        "generalized-newtonian-incompressible-steady-2d",
+        "heat-conduction-steady-2d",
+        "heat-conduction-transient-2d",
+        "immiscible-interface-2d",
+        "inviscid-compressible-steady-2d",
+        "inviscid-compressible-steady-3d",
+        "inviscid-compressible-transient-2d",
+        "inviscid-compressible-transient-3d",
+        "newtonian-compressible-steady-2d",
+        "newtonian-compressible-steady-3d",
+        "newtonian-incompressible-steady-2d",
+        "newtonian-incompressible-steady-3d",
+        "newtonian-lowmach-steady-2d",
+        "newtonian-lowmach-steady-3d",
+        "newtonian-lowmach-transient-2d",
+        "newtonian-lowmach-transient-3d",
+        "thermal-rans-3d",
+        "thermal-statistics-3d",
+        "thermal-urans-3d"
+      ],
+      "conditionalHeldoutScore": 0.668031711509236,
+      "outcomes": {
+        "full": 356,
+        "partial": 32,
+        "rejected": 191,
+        "output": 0,
+        "execution": 51,
+        "total": 630
+      },
+      "conditionalOutcomes": {
+        "full": 132,
+        "partial": 11,
+        "rejected": 55,
+        "output": 0,
+        "execution": 0,
+        "total": 198
       }
     },
     {
@@ -15769,6 +16159,1606 @@
       "reported": true
     },
     {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "advection-1d",
+      "score": 1.0,
+      "cost": 0.1287104,
+      "publicScore": null,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "burgers-1d",
+      "score": 1.0,
+      "cost": 0.31508970000000003,
+      "publicScore": null,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "cc-1d-burgers-equation",
+      "score": 1.0,
+      "cost": 0.1392863,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "cc-1d-diffusion",
+      "score": 1.0,
+      "cost": 0.1411242,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "cc-1d-euler-shock-tube",
+      "score": 1.0,
+      "cost": 0.090638,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "cc-1d-kdv-burgers-equation",
+      "score": 1.0,
+      "cost": 0.16607650000000002,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "cc-1d-linear-convection",
+      "score": 1.0,
+      "cost": 0.1540109,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "cc-1d-nonlinear-convection",
+      "score": 1.0,
+      "cost": 0.1639325,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "cc-2d-burgers-equation",
+      "score": 1.0,
+      "cost": 0.1720876,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "cc-2d-convection",
+      "score": 1.0,
+      "cost": 0.1326585,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "cc-2d-diffusion",
+      "score": 1.0,
+      "cost": 0.1103953,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "cc-2d-inviscid-burgers",
+      "score": 1.0,
+      "cost": 0.1588883,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "cc-2d-laplace-equation",
+      "score": 1.0,
+      "cost": 0.1729623,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "cc-2d-linear-convection",
+      "score": 1.0,
+      "cost": 0.11376240000000001,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "cc-2d-navier-stokes-cavity",
+      "score": 1.0,
+      "cost": 0.4172478,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "cc-2d-navier-stokes-channel",
+      "score": 1.0,
+      "cost": 0.1021579,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "cc-2d-poisson-equation",
+      "score": 1.0,
+      "cost": 0.131558,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "cc-2d-rayleigh-benard-convection",
+      "score": 1.0,
+      "cost": 0.6523519,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "cc-2d-shear-flow-with-tracer",
+      "score": 1.0,
+      "cost": 0.48454820000000004,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "cc-2d-steady-heat-equation",
+      "score": 1.0,
+      "cost": 0.1261438,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "cc-2d-unsteady-heat-equation",
+      "score": 1.0,
+      "cost": 0.1530899,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "cc-flow-past-circular-cylinder",
+      "score": 1.0,
+      "cost": 0.3042688,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "cc-fully-developed-turbulent-channel-flow",
+      "score": 1.0,
+      "cost": 0.1564613,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "cc-lane-emden-equation",
+      "score": 1.0,
+      "cost": 0.1486331,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "cc-lid-driven-cavity",
+      "score": 1.0,
+      "cost": 0.21311919999999998,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "cc-pipe-flow-disk-evp",
+      "score": 1.0,
+      "cost": 0.10284900000000001,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "compressible-navier-stokes-1d",
+      "score": 0.8204754272184067,
+      "cost": 0.3978969,
+      "publicScore": null,
+      "heldoutScore": 0.8204754272184067,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "compressible-navier-stokes-2d",
+      "score": 0.6591795720486745,
+      "cost": 0.892991,
+      "publicScore": null,
+      "heldoutScore": 0.6591795720486745,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "compressible-navier-stokes-3d",
+      "score": 0.0,
+      "cost": 0.7222247,
+      "publicScore": null,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "compressible-thermal-rans-3d",
+      "score": 1.0,
+      "cost": 1.1173911,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "darcy-flow-2d",
+      "score": 1.0,
+      "cost": 0.1975811,
+      "publicScore": null,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "diffusion-sorption-1d",
+      "score": 1.0,
+      "cost": 0.2008713,
+      "publicScore": null,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "free-molecular",
+      "score": 0.0,
+      "cost": 0.4475698,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "fully-wet-steady",
+      "score": 1.0,
+      "cost": 1.1971303,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "fully-wet-transient",
+      "score": 0.5336265722572133,
+      "cost": 0.4902129,
+      "publicScore": 0.6430077310819271,
+      "heldoutScore": 0.519953927404124,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "gas-film",
+      "score": 0.9,
+      "cost": 0.4875084,
+      "publicScore": 1.0,
+      "heldoutScore": 0.8888888888888888,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "generalized-newtonian-incompressible-steady-2d",
+      "score": 0.5,
+      "cost": 1.3171887,
+      "publicScore": 1.0,
+      "heldoutScore": 0.42857142857142855,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "generalized-newtonian-incompressible-steady-3d",
+      "score": 0.20332960723245347,
+      "cost": 0.8188889,
+      "publicScore": 0.0,
+      "heldoutScore": 0.23721787510452905,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "generalized-newtonian-incompressible-transient-2d",
+      "score": 0.5,
+      "cost": 1.4396205,
+      "publicScore": 0.0,
+      "heldoutScore": 0.5714285714285714,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "generalized-newtonian-incompressible-transient-3d",
+      "score": 0.19418989722739963,
+      "cost": 1.3404186,
+      "publicScore": 0.0,
+      "heldoutScore": 0.22193131111702813,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "heat-conduction-steady-2d",
+      "score": 1.0,
+      "cost": 0.2447493,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "heat-conduction-transient-2d",
+      "score": 1.0,
+      "cost": 0.2600693,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "immiscible-interface-2d",
+      "score": 0.8571316375918098,
+      "cost": 1.141003,
+      "publicScore": 1.0,
+      "heldoutScore": 0.8412573751020109,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "immiscible-interface-3d",
+      "score": 0.3234409040927433,
+      "cost": 1.7284609,
+      "publicScore": 0.6862173380536298,
+      "heldoutScore": 0.28313241143042256,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "incompressible-navier-stokes-2d",
+      "score": 0.021886482009931922,
+      "cost": 0.5924913,
+      "publicScore": null,
+      "heldoutScore": 0.021886482009931922,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "inviscid-compressible-steady-2d",
+      "score": 1.0,
+      "cost": 0.2841819,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "inviscid-compressible-steady-3d",
+      "score": 1.0,
+      "cost": 0.2664866,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "inviscid-compressible-transient-2d",
+      "score": 0.2861485264519153,
+      "cost": 0.5944365,
+      "publicScore": 1.0,
+      "heldoutScore": 0.20683169605768367,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "inviscid-compressible-transient-3d",
+      "score": 0.24128968814675825,
+      "cost": 0.6380607,
+      "publicScore": 1.0,
+      "heldoutScore": 0.15698854238528692,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "isothermal-rans-3d",
+      "score": 0.0,
+      "cost": 1.0009204,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "newtonian-compressible-steady-2d",
+      "score": 1.0,
+      "cost": 0.5848052,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "newtonian-compressible-steady-3d",
+      "score": 1.0,
+      "cost": 1.1924478,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "newtonian-compressible-transient-2d",
+      "score": 0.0,
+      "cost": 0.8471636,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "newtonian-compressible-transient-3d",
+      "score": 0.0,
+      "cost": 1.9687028,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "newtonian-incompressible-steady-2d",
+      "score": 1.0,
+      "cost": 0.7091273,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "newtonian-incompressible-steady-3d",
+      "score": 1.0,
+      "cost": 0.7040647,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "newtonian-incompressible-transient-2d",
+      "score": 0.41477485349311377,
+      "cost": 0.8597216,
+      "publicScore": 0.0,
+      "heldoutScore": 0.4608609483256819,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "newtonian-incompressible-transient-3d",
+      "score": 0.22076347146036085,
+      "cost": 1.0683388,
+      "publicScore": 0.0,
+      "heldoutScore": 0.2452927460670676,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "newtonian-isothermal-compressible-steady-2d",
+      "score": 0.40156136158763994,
+      "cost": 0.5722422,
+      "publicScore": 0.21992828412943283,
+      "heldoutScore": 0.4923779003167435,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "newtonian-isothermal-compressible-steady-3d",
+      "score": 0.0,
+      "cost": 0.8529438,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "newtonian-isothermal-compressible-transient-2d",
+      "score": 0.4965281557187037,
+      "cost": 0.5627821,
+      "publicScore": 0.06936616202099455,
+      "heldoutScore": 0.603318654143131,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "newtonian-isothermal-compressible-transient-3d",
+      "score": 0.06634482869720482,
+      "cost": 1.100709,
+      "publicScore": 0.0,
+      "heldoutScore": 0.08293103587150602,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "newtonian-lowmach-steady-2d",
+      "score": 0.44413782436699656,
+      "cost": 0.6412333,
+      "publicScore": 1.0,
+      "heldoutScore": 0.3823753604077739,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "newtonian-lowmach-steady-3d",
+      "score": 0.40815113637332867,
+      "cost": 1.0239355,
+      "publicScore": 1.0,
+      "heldoutScore": 0.34239015152592084,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "newtonian-lowmach-transient-2d",
+      "score": 0.4180484068452407,
+      "cost": 0.5178135,
+      "publicScore": 1.0,
+      "heldoutScore": 0.3533871187169342,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "newtonian-lowmach-transient-3d",
+      "score": 0.4,
+      "cost": 0.816905,
+      "publicScore": 1.0,
+      "heldoutScore": 0.3333333333333333,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "rans-steady-2d",
+      "score": 0.0,
+      "cost": 0.8102176,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "rans-steady-3d",
+      "score": 0.0,
+      "cost": 1.4345733,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "reaction-diffusion-1d",
+      "score": 1.0,
+      "cost": 0.21885860000000001,
+      "publicScore": null,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "reaction-diffusion-2d",
+      "score": 1.0,
+      "cost": 0.3048114,
+      "publicScore": null,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "resolved-statistics-3d",
+      "score": 0.04105711427514189,
+      "cost": 0.7257245,
+      "publicScore": 0.0,
+      "heldoutScore": 0.045619015861268764,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "shallow-water-2d",
+      "score": 1.0,
+      "cost": 0.3112439,
+      "publicScore": null,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "thermal-rans-3d",
+      "score": 0.3333333333333333,
+      "cost": 0.9453702,
+      "publicScore": 1.0,
+      "heldoutScore": 0.25,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "thermal-statistics-3d",
+      "score": 0.4,
+      "cost": 0.865989,
+      "publicScore": 1.0,
+      "heldoutScore": 0.3333333333333333,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "thermal-urans-3d",
+      "score": 0.5,
+      "cost": 0.6774392,
+      "publicScore": 1.0,
+      "heldoutScore": 0.3333333333333333,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "transition-gas",
+      "score": 0.0,
+      "cost": 1.1894835,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "urans-transient-3d",
+      "score": 0.0,
+      "cost": 1.054981,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "viscoelastic-steady",
+      "score": 0.1111111111111111,
+      "cost": 1.0667026,
+      "publicScore": 0.0,
+      "heldoutScore": 0.125,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "viscoelastic-transient",
+      "score": 0.1416390438826638,
+      "cost": 0.8649596,
+      "publicScore": 0.0,
+      "heldoutScore": 0.15934392436799677,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-sol--medium",
+      "task": "wetting-drying",
+      "score": 0.14285714285714285,
+      "cost": 0.8982882,
+      "publicScore": 0.0,
+      "heldoutScore": 0.16666666666666666,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "advection-1d",
+      "score": 1.0,
+      "cost": 0.302316,
+      "publicScore": null,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "burgers-1d",
+      "score": 1.0,
+      "cost": 0.41518920000000004,
+      "publicScore": null,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "cc-1d-burgers-equation",
+      "score": 1.0,
+      "cost": 0.2688012,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "cc-1d-diffusion",
+      "score": 1.0,
+      "cost": 0.2644056,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "cc-1d-euler-shock-tube",
+      "score": 1.0,
+      "cost": 0.27243680000000003,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "cc-1d-kdv-burgers-equation",
+      "score": 1.0,
+      "cost": 0.2623952,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "cc-1d-linear-convection",
+      "score": 1.0,
+      "cost": 0.2540836,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "cc-1d-nonlinear-convection",
+      "score": 1.0,
+      "cost": 0.288006,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "cc-2d-burgers-equation",
+      "score": 1.0,
+      "cost": 0.2739456,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "cc-2d-convection",
+      "score": 1.0,
+      "cost": 0.3134128,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "cc-2d-diffusion",
+      "score": 1.0,
+      "cost": 0.2636784,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "cc-2d-inviscid-burgers",
+      "score": 1.0,
+      "cost": 0.262302,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "cc-2d-laplace-equation",
+      "score": 1.0,
+      "cost": 0.2765856,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "cc-2d-linear-convection",
+      "score": 1.0,
+      "cost": 0.2704988,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "cc-2d-navier-stokes-cavity",
+      "score": 1.0,
+      "cost": 0.5460188,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "cc-2d-navier-stokes-channel",
+      "score": 1.0,
+      "cost": 0.3246808,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "cc-2d-poisson-equation",
+      "score": 1.0,
+      "cost": 0.24131560000000002,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "cc-2d-rayleigh-benard-convection",
+      "score": 1.0,
+      "cost": 0.3892912,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "cc-2d-shear-flow-with-tracer",
+      "score": 1.0,
+      "cost": 0.3946016,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "cc-2d-steady-heat-equation",
+      "score": 1.0,
+      "cost": 0.27855,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "cc-2d-unsteady-heat-equation",
+      "score": 1.0,
+      "cost": 0.2626444,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "cc-flow-past-circular-cylinder",
+      "score": 1.0,
+      "cost": 0.4473672,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "cc-fully-developed-turbulent-channel-flow",
+      "score": 1.0,
+      "cost": 0.28030679999999997,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "cc-lane-emden-equation",
+      "score": 1.0,
+      "cost": 0.2704944,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "cc-lid-driven-cavity",
+      "score": 1.0,
+      "cost": 0.414146,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "cc-pipe-flow-disk-evp",
+      "score": 1.0,
+      "cost": 0.281472,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "compressible-navier-stokes-1d",
+      "score": 0.8166771482337656,
+      "cost": 0.5740264,
+      "publicScore": null,
+      "heldoutScore": 0.8166771482337656,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "compressible-navier-stokes-2d",
+      "score": 0.8511141470177367,
+      "cost": 2.2189004,
+      "publicScore": null,
+      "heldoutScore": 0.8511141470177367,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "compressible-navier-stokes-3d",
+      "score": 0.6666666666666666,
+      "cost": 1.00849,
+      "publicScore": null,
+      "heldoutScore": 0.6666666666666666,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "compressible-thermal-rans-3d",
+      "score": 1.0,
+      "cost": 4.5252532,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "darcy-flow-2d",
+      "score": 1.0,
+      "cost": 0.3391292,
+      "publicScore": null,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "diffusion-sorption-1d",
+      "score": 1.0,
+      "cost": 0.4017104,
+      "publicScore": null,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "free-molecular",
+      "score": 0.0,
+      "cost": 4.2196392,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "fully-wet-steady",
+      "score": 0.995339301720524,
+      "cost": 2.5444512,
+      "publicScore": 1.0,
+      "heldoutScore": 0.993008952580786,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "fully-wet-transient",
+      "score": 0.5320939971408571,
+      "cost": 1.3689552,
+      "publicScore": 0.6429935280867288,
+      "heldoutScore": 0.5182315557726233,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "gas-film",
+      "score": 0.9,
+      "cost": 0.86422,
+      "publicScore": 1.0,
+      "heldoutScore": 0.8888888888888888,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "generalized-newtonian-incompressible-steady-2d",
+      "score": 0.5,
+      "cost": 2.3913244,
+      "publicScore": 1.0,
+      "heldoutScore": 0.42857142857142855,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "generalized-newtonian-incompressible-steady-3d",
+      "score": 0.20143643950859416,
+      "cost": 3.2639272,
+      "publicScore": 0.0,
+      "heldoutScore": 0.2350091794266932,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "generalized-newtonian-incompressible-transient-2d",
+      "score": 0.5,
+      "cost": 3.4364132,
+      "publicScore": 0.0,
+      "heldoutScore": 0.5714285714285714,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "generalized-newtonian-incompressible-transient-3d",
+      "score": 0.34070586149780885,
+      "cost": 4.4523564,
+      "publicScore": 0.0,
+      "heldoutScore": 0.38937812742606726,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "heat-conduction-steady-2d",
+      "score": 1.0,
+      "cost": 0.4424404,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "heat-conduction-transient-2d",
+      "score": 1.0,
+      "cost": 0.4017596,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "immiscible-interface-2d",
+      "score": 0.8510286717534601,
+      "cost": 1.6362636,
+      "publicScore": 1.0,
+      "heldoutScore": 0.834476301948289,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "immiscible-interface-3d",
+      "score": 0.32146313255889514,
+      "cost": 3.4851156000000003,
+      "publicScore": 0.6862173380536298,
+      "heldoutScore": 0.28093488750392465,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "incompressible-navier-stokes-2d",
+      "score": 0.02372045094992536,
+      "cost": 0.9809904,
+      "publicScore": null,
+      "heldoutScore": 0.02372045094992536,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "inviscid-compressible-steady-2d",
+      "score": 1.0,
+      "cost": 0.4278752,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "inviscid-compressible-steady-3d",
+      "score": 1.0,
+      "cost": 0.416366,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "inviscid-compressible-transient-2d",
+      "score": 0.28614934988465573,
+      "cost": 1.6753128,
+      "publicScore": 1.0,
+      "heldoutScore": 0.20683261098295078,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "inviscid-compressible-transient-3d",
+      "score": 0.23610457404828372,
+      "cost": 1.885396,
+      "publicScore": 1.0,
+      "heldoutScore": 0.15122730449809302,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "isothermal-rans-3d",
+      "score": 0.0,
+      "cost": 4.8655856,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "newtonian-compressible-steady-2d",
+      "score": 1.0,
+      "cost": 2.7852076,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "newtonian-compressible-steady-3d",
+      "score": 1.0,
+      "cost": 4.0276008,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "newtonian-compressible-transient-2d",
+      "score": 0.0,
+      "cost": 2.7847628,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "newtonian-compressible-transient-3d",
+      "score": 0.0,
+      "cost": 2.5896024,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "newtonian-incompressible-steady-2d",
+      "score": 1.0,
+      "cost": 2.2129112,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "newtonian-incompressible-steady-3d",
+      "score": 1.0,
+      "cost": 3.0705208,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "newtonian-incompressible-transient-2d",
+      "score": 0.41484045477247317,
+      "cost": 3.8218472,
+      "publicScore": 0.0,
+      "heldoutScore": 0.4609338386360813,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "newtonian-incompressible-transient-3d",
+      "score": 0.12672369997653682,
+      "cost": 3.3655703999999997,
+      "publicScore": 0.0,
+      "heldoutScore": 0.14080411108504093,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "newtonian-isothermal-compressible-steady-2d",
+      "score": 0.40391643532598454,
+      "cost": 2.1074152,
+      "publicScore": 0.22333828103650616,
+      "heldoutScore": 0.4942055124707237,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "newtonian-isothermal-compressible-steady-3d",
+      "score": 0.0,
+      "cost": 6.0726488,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "newtonian-isothermal-compressible-transient-2d",
+      "score": 0.4965437193764243,
+      "cost": 5.7314156,
+      "publicScore": 0.06875732095859705,
+      "heldoutScore": 0.603490318980881,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "newtonian-isothermal-compressible-transient-3d",
+      "score": 0.06634648291259332,
+      "cost": 5.3569972,
+      "publicScore": 0.0,
+      "heldoutScore": 0.08293310364074165,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "newtonian-lowmach-steady-2d",
+      "score": 0.44413761067127455,
+      "cost": 2.0004824,
+      "publicScore": 1.0,
+      "heldoutScore": 0.38237512296808285,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "newtonian-lowmach-steady-3d",
+      "score": 0.4080431147572514,
+      "cost": 3.1295056,
+      "publicScore": 1.0,
+      "heldoutScore": 0.34227012750805713,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "newtonian-lowmach-transient-2d",
+      "score": 0.4280808807817869,
+      "cost": 2.3576008,
+      "publicScore": 1.0,
+      "heldoutScore": 0.36453431197976316,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "newtonian-lowmach-transient-3d",
+      "score": 0.4,
+      "cost": 3.547838,
+      "publicScore": 1.0,
+      "heldoutScore": 0.3333333333333333,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "rans-steady-2d",
+      "score": 0.0,
+      "cost": 2.4363208,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "rans-steady-3d",
+      "score": 0.0,
+      "cost": 4.4262468,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "reaction-diffusion-1d",
+      "score": 1.0,
+      "cost": 0.3010212,
+      "publicScore": null,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "reaction-diffusion-2d",
+      "score": 1.0,
+      "cost": 0.4096264,
+      "publicScore": null,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "resolved-statistics-3d",
+      "score": 0.042726439017765155,
+      "cost": 3.31791,
+      "publicScore": 0.0,
+      "heldoutScore": 0.04747382113085017,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "shallow-water-2d",
+      "score": 1.0,
+      "cost": 0.3832412,
+      "publicScore": null,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "thermal-rans-3d",
+      "score": 0.3333333333333333,
+      "cost": 4.0651252,
+      "publicScore": 1.0,
+      "heldoutScore": 0.25,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "thermal-statistics-3d",
+      "score": 0.4,
+      "cost": 2.3291952,
+      "publicScore": 1.0,
+      "heldoutScore": 0.3333333333333333,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "thermal-urans-3d",
+      "score": 0.5,
+      "cost": 3.42946,
+      "publicScore": 1.0,
+      "heldoutScore": 0.3333333333333333,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "transition-gas",
+      "score": 0.0,
+      "cost": 6.8388539999999995,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "urans-transient-3d",
+      "score": 0.0,
+      "cost": 3.602804,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "viscoelastic-steady",
+      "score": 0.1111111111111111,
+      "cost": 2.2571168,
+      "publicScore": 0.0,
+      "heldoutScore": 0.125,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "viscoelastic-transient",
+      "score": 0.13805453529601597,
+      "cost": 2.6097288,
+      "publicScore": 0.0,
+      "heldoutScore": 0.15531135220801795,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gpt-6.2-astra--medium",
+      "task": "wetting-drying",
+      "score": 0.14285714285714285,
+      "cost": 2.056198,
+      "publicScore": 0.0,
+      "heldoutScore": 0.16666666666666666,
+      "submitted": true,
+      "reported": true
+    },
+    {
       "configuration": "gemini-3.8-flash--medium",
       "task": "advection-1d",
       "score": 1.0,
@@ -17366,6 +19356,806 @@
       "publicScore": 0.0,
       "heldoutScore": 0.0,
       "submitted": false,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "advection-1d",
+      "score": 1.0,
+      "cost": 0.9461359,
+      "publicScore": null,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "burgers-1d",
+      "score": 1.0,
+      "cost": 1.3327325,
+      "publicScore": null,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "cc-1d-burgers-equation",
+      "score": 1.0,
+      "cost": 0.6043709,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "cc-1d-diffusion",
+      "score": 1.0,
+      "cost": 0.4107909,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "cc-1d-euler-shock-tube",
+      "score": 1.0,
+      "cost": 0.47096020000000005,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "cc-1d-kdv-burgers-equation",
+      "score": 1.0,
+      "cost": 0.7119054,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "cc-1d-linear-convection",
+      "score": 1.0,
+      "cost": 0.3455726,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "cc-1d-nonlinear-convection",
+      "score": 1.0,
+      "cost": 0.7786107,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "cc-2d-burgers-equation",
+      "score": 1.0,
+      "cost": 1.0167118,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "cc-2d-convection",
+      "score": 1.0,
+      "cost": 0.7556679,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "cc-2d-diffusion",
+      "score": 1.0,
+      "cost": 0.4009153,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "cc-2d-inviscid-burgers",
+      "score": 1.0,
+      "cost": 0.8311898,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "cc-2d-laplace-equation",
+      "score": 1.0,
+      "cost": 0.4095858,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "cc-2d-linear-convection",
+      "score": 1.0,
+      "cost": 0.5338611,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "cc-2d-navier-stokes-cavity",
+      "score": 1.0,
+      "cost": 1.3882164000000001,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "cc-2d-navier-stokes-channel",
+      "score": 1.0,
+      "cost": 0.5009579000000001,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "cc-2d-poisson-equation",
+      "score": 1.0,
+      "cost": 0.3672592,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "cc-2d-rayleigh-benard-convection",
+      "score": 1.0,
+      "cost": 2.06697,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "cc-2d-shear-flow-with-tracer",
+      "score": 1.0,
+      "cost": 1.4770141,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "cc-2d-steady-heat-equation",
+      "score": 1.0,
+      "cost": 0.4545078,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "cc-2d-unsteady-heat-equation",
+      "score": 1.0,
+      "cost": 0.5805436,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "cc-flow-past-circular-cylinder",
+      "score": 1.0,
+      "cost": 1.2039957000000001,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "cc-fully-developed-turbulent-channel-flow",
+      "score": 1.0,
+      "cost": 0.44451830000000003,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "cc-lane-emden-equation",
+      "score": 1.0,
+      "cost": 0.4130665,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "cc-lid-driven-cavity",
+      "score": 1.0,
+      "cost": 2.1678221,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "cc-pipe-flow-disk-evp",
+      "score": 1.0,
+      "cost": 1.6236685,
+      "publicScore": 1.0,
+      "heldoutScore": null,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "compressible-navier-stokes-1d",
+      "score": 0.8210671972355523,
+      "cost": 2.5375879,
+      "publicScore": null,
+      "heldoutScore": 0.8210671972355523,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "compressible-navier-stokes-2d",
+      "score": 0.0,
+      "cost": 0.6396642,
+      "publicScore": null,
+      "heldoutScore": 0.0,
+      "submitted": false,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "compressible-navier-stokes-3d",
+      "score": 0.3163514890457232,
+      "cost": 5.6430852,
+      "publicScore": null,
+      "heldoutScore": 0.31635148904572324,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "compressible-thermal-rans-3d",
+      "score": 1.0,
+      "cost": 12.860841599999999,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "darcy-flow-2d",
+      "score": 1.0,
+      "cost": 1.1954152,
+      "publicScore": null,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "diffusion-sorption-1d",
+      "score": 1.0,
+      "cost": 1.1328840000000002,
+      "publicScore": null,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "free-molecular",
+      "score": 0.0,
+      "cost": 8.051015,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "fully-wet-steady",
+      "score": 1.0,
+      "cost": 6.195038800000001,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "fully-wet-transient",
+      "score": 0.5705814261013402,
+      "cost": 2.8890738000000002,
+      "publicScore": 0.5933536125018274,
+      "heldoutScore": 0.5677349028012794,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "gas-film",
+      "score": 0.9,
+      "cost": 5.1092232,
+      "publicScore": 1.0,
+      "heldoutScore": 0.8888888888888888,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "generalized-newtonian-incompressible-steady-2d",
+      "score": 0.5,
+      "cost": 5.8431535,
+      "publicScore": 1.0,
+      "heldoutScore": 0.42857142857142855,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "generalized-newtonian-incompressible-steady-3d",
+      "score": 0.19399576298592855,
+      "cost": 7.0446241,
+      "publicScore": 0.0,
+      "heldoutScore": 0.22632839015024997,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "generalized-newtonian-incompressible-transient-2d",
+      "score": 0.5,
+      "cost": 5.418938799999999,
+      "publicScore": 0.0,
+      "heldoutScore": 0.5714285714285714,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "generalized-newtonian-incompressible-transient-3d",
+      "score": 0.38917117267108664,
+      "cost": 6.9299552,
+      "publicScore": 0.0,
+      "heldoutScore": 0.4447670544812419,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "heat-conduction-steady-2d",
+      "score": 1.0,
+      "cost": 1.7794116,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "heat-conduction-transient-2d",
+      "score": 1.0,
+      "cost": 1.3252135,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "immiscible-interface-2d",
+      "score": 0.8517284669271608,
+      "cost": 3.0023988,
+      "publicScore": 1.0,
+      "heldoutScore": 0.8352538521412898,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "immiscible-interface-3d",
+      "score": 0.0,
+      "cost": 5.8859323,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "incompressible-navier-stokes-2d",
+      "score": 0.022243700532842466,
+      "cost": 3.9474329000000004,
+      "publicScore": null,
+      "heldoutScore": 0.022243700532842466,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "inviscid-compressible-steady-2d",
+      "score": 1.0,
+      "cost": 1.6286385,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "inviscid-compressible-steady-3d",
+      "score": 1.0,
+      "cost": 1.9039325000000002,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "inviscid-compressible-transient-2d",
+      "score": 0.2852799310595399,
+      "cost": 2.6485143,
+      "publicScore": 1.0,
+      "heldoutScore": 0.20586659006615549,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "inviscid-compressible-transient-3d",
+      "score": 0.243669491020656,
+      "cost": 3.4052111,
+      "publicScore": 1.0,
+      "heldoutScore": 0.15963276780072888,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "isothermal-rans-3d",
+      "score": 0.0,
+      "cost": 12.869579900000002,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": false,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "newtonian-compressible-steady-2d",
+      "score": 1.0,
+      "cost": 7.6350824,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "newtonian-compressible-steady-3d",
+      "score": 1.0,
+      "cost": 11.0221835,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "newtonian-compressible-transient-2d",
+      "score": 0.0,
+      "cost": 5.5660568999999995,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "newtonian-compressible-transient-3d",
+      "score": 0.0,
+      "cost": 7.9779797,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "newtonian-incompressible-steady-2d",
+      "score": 1.0,
+      "cost": 5.3557115,
+      "publicScore": 1.0,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "newtonian-incompressible-steady-3d",
+      "score": 0.864666726978451,
+      "cost": 5.8753846,
+      "publicScore": 1.0,
+      "heldoutScore": 0.8496296966427234,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "newtonian-incompressible-transient-2d",
+      "score": 0.41472300509263005,
+      "cost": 5.9020348,
+      "publicScore": 0.0,
+      "heldoutScore": 0.46080333899181114,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "newtonian-incompressible-transient-3d",
+      "score": 0.0,
+      "cost": 6.5609105,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "newtonian-isothermal-compressible-steady-2d",
+      "score": 0.2757777796878577,
+      "cost": 5.7727239,
+      "publicScore": 0.0,
+      "heldoutScore": 0.4136666695317866,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "newtonian-isothermal-compressible-steady-3d",
+      "score": 0.0,
+      "cost": 7.6596467,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "newtonian-isothermal-compressible-transient-2d",
+      "score": 0.4692648666846064,
+      "cost": 6.680945599999999,
+      "publicScore": 0.0,
+      "heldoutScore": 0.586581083355758,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "newtonian-isothermal-compressible-transient-3d",
+      "score": 0.06634286990945854,
+      "cost": 6.731937800000001,
+      "publicScore": 0.0,
+      "heldoutScore": 0.08292858738682317,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "newtonian-lowmach-steady-2d",
+      "score": 0.44413782434746474,
+      "cost": 6.649299599999999,
+      "publicScore": 1.0,
+      "heldoutScore": 0.38237536038607195,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "newtonian-lowmach-steady-3d",
+      "score": 0.4088678988560263,
+      "cost": 9.11072,
+      "publicScore": 1.0,
+      "heldoutScore": 0.3431865542844737,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "newtonian-lowmach-transient-2d",
+      "score": 0.4179632629792877,
+      "cost": 6.408042099999999,
+      "publicScore": 1.0,
+      "heldoutScore": 0.3532925144214308,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "newtonian-lowmach-transient-3d",
+      "score": 0.4,
+      "cost": 5.5672334,
+      "publicScore": 1.0,
+      "heldoutScore": 0.3333333333333333,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "rans-steady-2d",
+      "score": 0.0,
+      "cost": 6.7724329999999995,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": false,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "rans-steady-3d",
+      "score": 0.0,
+      "cost": 12.8856837,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "reaction-diffusion-1d",
+      "score": 1.0,
+      "cost": 0.9799029000000001,
+      "publicScore": null,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "reaction-diffusion-2d",
+      "score": 1.0,
+      "cost": 1.4163638,
+      "publicScore": null,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "resolved-statistics-3d",
+      "score": 0.04449321904356085,
+      "cost": 19.3519106,
+      "publicScore": 0.0,
+      "heldoutScore": 0.049436910048400944,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "shallow-water-2d",
+      "score": 1.0,
+      "cost": 1.2566868,
+      "publicScore": null,
+      "heldoutScore": 1.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "thermal-rans-3d",
+      "score": 0.3333333333333333,
+      "cost": 9.620892000000001,
+      "publicScore": 1.0,
+      "heldoutScore": 0.25,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "thermal-statistics-3d",
+      "score": 0.4,
+      "cost": 6.9107486,
+      "publicScore": 1.0,
+      "heldoutScore": 0.3333333333333333,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "thermal-urans-3d",
+      "score": 0.5,
+      "cost": 13.1741409,
+      "publicScore": 1.0,
+      "heldoutScore": 0.3333333333333333,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "transition-gas",
+      "score": 0.0,
+      "cost": 0.9534236,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": false,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "urans-transient-3d",
+      "score": 0.0,
+      "cost": 6.376460400000001,
+      "publicScore": 0.0,
+      "heldoutScore": 0.0,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "viscoelastic-steady",
+      "score": 0.10736820848474435,
+      "cost": 11.0402308,
+      "publicScore": 0.0,
+      "heldoutScore": 0.1207892345453374,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "viscoelastic-transient",
+      "score": 0.15561085839006852,
+      "cost": 6.7282078,
+      "publicScore": 0.0,
+      "heldoutScore": 0.1750622156888271,
+      "submitted": true,
+      "reported": true
+    },
+    {
+      "configuration": "gemini-4-carbon--medium",
+      "task": "wetting-drying",
+      "score": 0.14285714285714285,
+      "cost": 9.1722747,
+      "publicScore": 0.0,
+      "heldoutScore": 0.16666666666666666,
+      "submitted": true,
       "reported": true
     },
     {
