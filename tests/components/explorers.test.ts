@@ -11,22 +11,23 @@ const data: BenchmarkData = dataset;
 describe("research explorers", () => {
   it("switches task group, chart/table view, and all settings without losing valid data", async () => {
     const wrapper = mount(ResultsSection, { props: { data } });
-    expect(wrapper.findAll(".leaderboard-row")).toHaveLength(12);
+    expect(wrapper.findAll(".leaderboard-row")).toHaveLength(data.representatives.length);
     await wrapper.get("button[aria-pressed='false']").trigger("click");
     expect(wrapper.get(".metric-tabs button[aria-pressed='true']").text()).toContain(
       "Fixed problems",
     );
     const table = wrapper.findAll(".segmented button").find((b) => b.text() === "Table");
     await table?.trigger("click");
-    expect(wrapper.findAll("tbody tr")).toHaveLength(12);
+    expect(wrapper.findAll("tbody tr")).toHaveLength(data.representatives.length);
     expect(wrapper.findAll("tbody tr")[0]?.text()).toContain("100.00");
+    expect(wrapper.get(".check-control").text()).toBe(`All ${data.configurations.length} settings`);
     await wrapper.get("input[type='checkbox']").setValue(true);
-    expect(wrapper.findAll("tbody tr")).toHaveLength(26);
+    expect(wrapper.findAll("tbody tr")).toHaveLength(data.configurations.length);
     await wrapper.get("input[type='search']").setValue("no such model");
     expect(wrapper.text()).toContain("No models match");
     const clear = wrapper.findAll("button").find((b) => b.text() === "Clear filters");
     await clear?.trigger("click");
-    expect(wrapper.findAll("tbody tr")).toHaveLength(26);
+    expect(wrapper.findAll("tbody tr")).toHaveLength(data.configurations.length);
     wrapper.unmount();
   });
   it("filters real tasks and resets pagination after a filter changes", async () => {

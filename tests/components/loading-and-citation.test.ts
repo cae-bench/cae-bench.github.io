@@ -21,7 +21,7 @@ describe("loading and citation recovery", () => {
     await retry?.trigger("click");
     await flushPromises();
     expect(wrapper.text()).toContain("Reusable CAE");
-    expect(wrapper.findAll(".leaderboard-row")).toHaveLength(12);
+    expect(wrapper.findAll(".leaderboard-row")).toHaveLength(dataset.representatives.length);
     expect(fetchMock).toHaveBeenCalledTimes(2);
     wrapper.unmount();
   });

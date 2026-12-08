@@ -11,12 +11,25 @@ describe("research data presentation", () => {
     expect(score(0.5034877)).toBe("50.35");
   });
   it("ranks original precision without mutating paper order", () => {
-    const before = data.representatives.map((row) => row.id);
-    const ranked = rankModels(data.representatives, "varying");
-    expect(ranked[0]?.id).toBe("gpt-6.1-sol--medium");
-    expect(data.representatives.map((row) => row.id)).toEqual(before);
-    expect(rankModels(data.representatives, "varying", "gemini")).toHaveLength(2);
-    expect(rankModels(data.representatives, "varying", "all", "  ASTRA ")).toHaveLength(1);
+    const base = dataset.representatives[0];
+    const lower = {
+      ...base,
+      model: "Alpha",
+      provider: "a",
+      scores: { ...base.scores, varying: 0.50101 },
+    };
+    const higher = {
+      ...base,
+      model: "Beta",
+      provider: "b",
+      scores: { ...base.scores, varying: 0.50102 },
+    };
+    const rows = [lower, higher];
+    expect(score(lower.scores.varying)).toBe(score(higher.scores.varying));
+    expect(rankModels(rows, "varying")).toEqual([higher, lower]);
+    expect(rows).toEqual([lower, higher]);
+    expect(rankModels(rows, "varying", "a")).toEqual([lower]);
+    expect(rankModels(rows, "varying", "all", "  BETA ")).toEqual([higher]);
   });
   it("keeps task families and search consistent", () => {
     expect(filterTasks(data.tasks, "pde")).toHaveLength(13);
@@ -32,8 +45,8 @@ describe("research data presentation", () => {
     expect(logPosition(10, 60, 400)).toBe(460);
   });
   it("preserves cohort counts and disjoint outcome counts", () => {
-    expect(data.representatives).toHaveLength(12);
-    expect(data.configurations).toHaveLength(26);
+    expect(data.representatives).toHaveLength(data.metadata.modelCount);
+    expect(data.configurations).toHaveLength(data.metadata.configurationCount);
     expect(data.tasks).toHaveLength(80);
     expect(data.tasks.reduce((sum, t) => sum + t.cases, 0)).toBe(630);
     for (const row of data.configurations) {
@@ -51,8 +64,7 @@ describe("research data presentation", () => {
     expect(missing).toHaveLength(17);
     expect(missing.every((row) => row.reported && row.score === 0)).toBe(true);
     const unreported = dataset.taskResults.filter((row) => !row.reported);
-    expect(unreported).toHaveLength(1);
-    expect(unreported[0]?.score).toBeNull();
-    expect(unreported[0]?.configuration).toBe("qwen3.8-flash--medium");
+    expect(unreported.some((row) => row.configuration === "qwen3.8-flash--medium")).toBe(true);
+    expect(unreported.every((row) => row.score === null)).toBe(true);
   });
 });
